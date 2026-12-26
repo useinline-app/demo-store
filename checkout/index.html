@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cart · Demo store</title>
+<meta name="description" content="A demo store. Nothing here is for sale.">
+<link rel="icon" href="../images/icon.svg">
+<link rel="stylesheet" href="../assets/store.css">
+<script src="../assets/store.js" defer></script>
+</head>
+<body>
+<p class="notice">This is a demo store. Nothing here is for sale.</p>
+<header>
+  <a class="logo" href="../">Demo store</a>
+  <nav><a href="../sneaker/">Sneaker</a><a href="../hoodie/">Hoodie</a><a href="../about/">About</a><a href="../checkout/">Cart (<span data-count>0</span>)</a></nav>
+</header>
+<main>
+<section class="text">
+  <h1>Your cart</h1>
+  <ul data-cart></ul>
+  <p data-empty>Your cart is empty.</p>
+  <button class="button" data-clear>Empty the cart</button>
+</section>
+</main>
+<footer>Opened at <time data-now></time></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Launch sneaker · Demo store</title>
+<meta name="description" content="A demo store. Nothing here is for sale.">
+<link rel="icon" href="../images/icon.svg">
+<link rel="stylesheet" href="../assets/store.css">
+<script src="../assets/store.js" defer></script>
+</head>
+<body>
+<p class="notice">This is a demo store. Nothing here is for sale.</p>
+<header>
+  <a class="logo" href="../">Demo store</a>
+  <nav><a href="../sneaker/">Sneaker</a><a href="../hoodie/">Hoodie</a><a href="../about/">About</a><a href="../checkout/">Cart (<span data-count>0</span>)</a></nav>
+</header>
+<main>
+<section class="product">
+  <img src="../images/sneaker.svg" alt="Launch sneaker" width="480" height="320">
+  <div>
+    <h1>Launch sneaker</h1>
+    <p class="price">$140</p>
+    <p>Limited pairs, released once. This is the page to put a waiting room in front of.</p>
+    <button class="button" data-add="Launch sneaker">Add to cart</button>
+    <p role="status" data-status></p>
+  </div>
+</section>
+</main>
+<footer>Opened at <time data-now></time></footer>
+</body>
+</html>

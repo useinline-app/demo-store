@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Demo store</title>
+<meta name="description" content="A demo store. Nothing here is for sale.">
+<link rel="icon" href="./images/icon.svg">
+<link rel="stylesheet" href="./assets/store.css">
+<script src="./assets/store.js" defer></script>
+</head>
+<body>
+<p class="notice">This is a demo store. Nothing here is for sale.</p>
+<header>
+  <a class="logo" href="./">Demo store</a>
+  <nav><a href="./sneaker/">Sneaker</a><a href="./hoodie/">Hoodie</a><a href="./about/">About</a><a href="./checkout/">Cart (<span data-count>0</span>)</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <h1>The launch sneaker is here</h1>
+    <p>Limited pairs, released once.</p>
+    <a class="button" href="./sneaker/">See the sneaker</a>
+  </div>
+  <img src="./images/sneaker.svg" alt="A blue and orange sneaker" width="480" height="320">
+</section>
+<section class="grid">
+  <a class="card" href="./sneaker/"><img src="./images/sneaker.svg" alt="" width="480" height="320"><strong>Launch sneaker</strong><span>$140</span></a>
+  <a class="card" href="./hoodie/"><img src="./images/hoodie.svg" alt="" width="480" height="320"><strong>Heavy hoodie</strong><span>$85</span></a>
+</section>
+</main>
+<footer>Opened at <time data-now></time></footer>
+</body>
+</html>

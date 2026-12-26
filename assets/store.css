@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 system-ui, sans-serif; color: #1d1b16; background: #faf8f3; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; height: auto; border-radius: 16px; background: #efe9dc; }
+h1 { margin: 0 0 8px; font-size: clamp(30px, 5vw, 48px); line-height: 1.1; letter-spacing: -.03em; text-wrap: balance; }
+.notice { margin: 0; padding: 8px 16px; font-size: 14px; text-align: center; color: #fff; background: #1d1b16; }
+header, main, footer { max-width: 1040px; margin: 0 auto; padding: 20px; }
+header { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+nav a:hover { text-decoration: underline; }
+.logo { font-size: 20px; font-weight: 800; letter-spacing: -.03em; }
+.hero, .product { display: grid; gap: 32px; align-items: center; padding: 24px 0 48px; }
+.grid { display: grid; gap: 20px; }
+@media (min-width: 720px) { .hero, .product, .grid { grid-template-columns: 1fr 1fr; } }
+.card { display: grid; gap: 4px; padding: 12px 12px 18px; border-radius: 24px; background: #fff; }
+.card strong { margin-top: 8px; }
+.price { margin: 0; font-size: 24px; font-weight: 700; }
+.button { display: inline-block; padding: 12px 24px; border: 0; border-radius: 999px; font: inherit; font-weight: 700; color: #fff; background: #d6451b; cursor: pointer; }
+.button:hover { background: #b93812; }
+.text { max-width: 620px; padding: 24px 0 48px; }
+footer { font-size: 14px; color: #6d675a; }
